@@ -24,3 +24,14 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Clickable elements: pointer cursor + subtle hover */
+a,
+button,
+select,
+label:has(input[type="checkbox"]),
+label:has(input[type="file"]),
+input[type="checkbox"],
+input[type="radio"] {
+  cursor: pointer;
+}
